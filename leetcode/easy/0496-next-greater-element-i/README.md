@@ -55,22 +55,25 @@ Explanation: The next greater element for each value of nums1 is as follows:
 ## Solution
 
 **Language:** Python  
-**Runtime:** 35 ms (beats 11.39%)  
-**Memory:** 19.3 MB (beats 71.73%)  
-**Submitted:** 2026-12-03T06:24:52.504Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 19.3 MB (beats 41.94%)  
+**Submitted:** 2026-12-03T07:06:49.977Z  
 
 ```py
 class Solution:
     def nextGreaterElement(self, nums1: list[int], nums2: list[int]) -> list[int]:
         ans  = [-1] * len(nums1)
-        nums2_len = len(nums2)
-        for i, num in enumerate(nums1):
-            if num in nums2:
-                idx = nums2.index(num)
-                for j in range(idx, nums2_len):
-                    if j < nums2_len - 1 and num < nums2[j + 1]:
-                        ans[i] = nums2[j + 1]
-                        break
+        stack = []
+        next_great = {}
+
+        for num in nums2:
+            while stack and num > stack[-1]:
+                next_great[stack.pop()] = num
+            stack.append(num)
+            if num <= stack[-1]:
+                stack.append(num)
+        for i, num1 in enumerate(nums1):
+            ans[i] = next_great.get(num1, -1)
         return ans
 
 ```
