@@ -56,8 +56,8 @@ Explanation: The next greater element for each value of nums1 is as follows:
 
 **Language:** Python  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 19.3 MB (beats 41.94%)  
-**Submitted:** 2026-12-03T07:06:49.977Z  
+**Memory:** 19.6 MB (beats 13.35%)  
+**Submitted:** 2026-12-03T07:08:05.967Z  
 
 ```py
 class Solution:
@@ -70,8 +70,6 @@ class Solution:
             while stack and num > stack[-1]:
                 next_great[stack.pop()] = num
             stack.append(num)
-            if num <= stack[-1]:
-                stack.append(num)
         for i, num1 in enumerate(nums1):
             ans[i] = next_great.get(num1, -1)
         return ans
