@@ -43,9 +43,9 @@ Output: [[2,2,2,2]]
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 19.3 MB  
-**Submitted:** 2026-12-07T15:20:50.420Z  
+**Runtime:** 407 ms (beats 39.22%)  
+**Memory:** 19.2 MB (beats 80.22%)  
+**Submitted:** 2026-12-07T15:23:10.378Z  
 
 ```py
 class Solution:
@@ -58,7 +58,7 @@ class Solution:
             if i > 0 and nums[i] == nums[i-1]:
                 continue
             for j in range(i+1, n):
-                if j != 0 and nums[j] == nums[j-1]:
+                if j !=  i+1 and nums[j] == nums[j-1]:
                     continue
                 k = j+1
                 l = n-1
