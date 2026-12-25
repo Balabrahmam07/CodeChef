@@ -1,10 +1,12 @@
 <div align="center">
 
-# 🧠 Coding Solutions
+<img src="https://images.weserv.nl/?url=github.com/PushMyCode-HQ.png&w=140&h=140&mask=corners&mrad=28" width="70" height="70" alt="PushMyCode Logo" />
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-77-blue?style=for-the-badge)
+# Coding Solutions
+
+![Total Solved](https://img.shields.io/badge/Total_Solved-78-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
-![Last Synced](https://img.shields.io/badge/Last_Synced-12--7--2026-green?style=for-the-badge)
+![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--25-green?style=for-the-badge)
 
 > 🚀 Auto-synced by [**PushMyCode**](https://github.com/PushMyCode-HQ) — solve it, forget it, it's on GitHub.
 
@@ -17,15 +19,15 @@
 | Difficulty | Solved |
 |:---:|:---:|
 | 🟢 Easy | **33** |
-| 🟡 Medium | **43** |
+| 🟡 Medium | **44** |
 | 🔴 Hard | **1** |
-| **Total** | **77** |
+| **Total** | **78** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Python | **60** |
+| Python | **61** |
 | SQL | **17** |
 
 ## 📂 Repository Structure
@@ -38,6 +40,8 @@
 │   └── hard/
 ├── hackerrank/
 ├── codechef/
+├── codeforces/
+├── codingninjas/
 └── gfg/
 ```
 
@@ -45,6 +49,6 @@
 
 <div align="center">
 
-*Last updated: 2026-12-07* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
+*Last updated: 2026-12-25* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
